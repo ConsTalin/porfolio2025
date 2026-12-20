@@ -1,39 +1,38 @@
----
-import ExperienceItem from "./ExperienceItem.astro";
-const EXPERIENCE = [
-  {
-    title: "Frontend Developer en Ziacom Group",
-    date: "Marzo 2026 - Actualmente",
-    description:
-      "Diseño, desarrollo y mantenimiento de sitios web corporativos mediante WordPress, utilizando Elementor y WPBakery para la creación de interfaces modernas, intuitivas y responsive. Maquetación de páginas con HTML5, CSS3 y JavaScript, garantizando la compatibilidad entre navegadores y dispositivos. Desarrollo e integración de funcionalidades personalizadas con PHP, así como gestión de contenidos multidioma mediante WPML.Optimización del rendimiento, accesibilidad y experiencia de usuario mediante la mejora de tiempos de carga, optimización de imágenes y aplicación de buenas prácticas de desarrollo web. Administración de múltiples sitios web, implementación de nuevas secciones, landing pages y componentes visuales, colaborando con equipos de diseño y marketing para ofrecer soluciones funcionales y alineadas con la identidad digital de la empresa.",
-    link: "#",
-    linkText: "Ver más",
-  },
-  {
-    title: "Frontend Developer en SEBN",
-    date: "Junio 2025 -  Marzo 2026",
-    description:
-      "Desarrollo y mantenimiento de interfaces web utilizando Astro, JavaScript, HTML5 y CSS. Maquetación responsive con Bootstrap y Tailwind CSS, asegurando compatibilidad multidispositivo. Implementación de funcionalidades frontend y conexión con lógica backend en C#. Gestión y consulta de bases de datos mediante SQL. Uso de Node.js en el entorno de desarrollo. Control de versiones y trabajo colaborativo con Git. Trabajo bajo metodología Scrum, participando en dailys, planificación y revisiones. Uso de Power BI para visualización y análisis de datos. Mejora continua del código, usabilidad y rendimiento de las aplicaciones.",
-    link: "#",
-    linkText: "Ver más",
-  },
-  {
-    title: "Prácticas en Desarrollo y Diseño Web",
-    date: "Junio 2024",
-    description:
-      "Desarrollo e implementación de sitios web en WordPress utilizando Elementor y WPBakery, con personalización avanzada mediante HTML, CSS y JavaScript. Diseño responsive, accesible y optimizado para SEO. Gestión de dominios, hosting, bases de datos y archivos vía FTP.",
-    link: "#",
-    linkText: "Ver más",
-  },
-];
----
-
-<ol class="relative border-s border-gray-200 dark:border-gray-700 ml-3">
-  {
-    EXPERIENCE.map((experience) => (
-      <li class="mb-10 ms-4">
-        <ExperienceItem {...experience} />
-      </li>
-    ))
-  }
-</ol>
+<section id="experiencia">
+    <div class="sec-head reveal">
+      <div><p class="mono kicker">03 — Trayectoria</p><h2>Experiencia</h2></div>
+    </div>
+    <article class="exp reveal">
+      <p class="when">Actualidad</p>
+      <div><h3>Técnica de expansión <span>en Grupo Restalia</span></h3>
+      <ul>
+        <li>Mi puesto actual, en el equipo de expansión. El diseño y desarrollo web sigue siendo mi camino en proyectos freelance para clientes.</li>
+      </ul></div>
+    </article>
+    <article class="exp reveal">
+      <p class="when">2026</p>
+      <div><h3>Frontend Developer <span>en Ziacom Group</span></h3>
+      <ul>
+        <li>Diseñé, desarrollé y mantuve sitios corporativos en WordPress (Elementor y WPBakery), llegando a llevar 12 webs a la vez.</li>
+        <li>Maquetación con HTML5, CSS3 y JavaScript; funcionalidades personalizadas con PHP y multiidioma con WPML.</li>
+        <li>Optimización de rendimiento, accesibilidad y UX junto a los equipos de diseño y marketing.</li>
+      </ul><div class="chips" style="margin-top:16px"><span class="chip">WordPress</span><span class="chip">Elementor</span><span class="chip">WPBakery</span><span class="chip">PHP</span><span class="chip">WPML</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div>
+    </article>
+    <article class="exp reveal">
+      <p class="when">Junio 2025 — Marzo 2026</p>
+      <div><h3>Frontend Developer <span>en SEBN</span></h3>
+      <ul>
+        <li>Interfaces con Astro, JavaScript, HTML5 y CSS; responsive con Bootstrap y Tailwind CSS.</li>
+        <li>Conexión con lógica backend en C#, consultas SQL y entorno Node.js.</li>
+        <li>Trabajo con Git bajo metodología Scrum y visualización de datos con Power BI.</li>
+      </ul><div class="chips" style="margin-top:16px"><span class="chip">Astro</span><span class="chip">Tailwind CSS</span><span class="chip">Bootstrap</span><span class="chip">C#</span><span class="chip">SQL</span><span class="chip">Node.js</span><span class="chip">Git</span><span class="chip">Scrum</span></div></div>
+    </article>
+    <article class="exp reveal">
+      <p class="when">Junio 2024</p>
+      <div><h3>Prácticas <span>en Desarrollo y Diseño Web</span></h3>
+      <ul>
+        <li>Sitios WordPress con Elementor y WPBakery, personalizados con HTML, CSS y JavaScript.</li>
+        <li>Diseño responsive, accesible y optimizado para SEO; gestión de dominios, hosting y FTP.</li>
+      </ul><div class="chips" style="margin-top:16px"><span class="chip">WordPress</span><span class="chip">Elementor</span><span class="chip">WPBakery</span><span class="chip">SEO</span><span class="chip">FTP</span></div></div>
+    </article>
+  </section>

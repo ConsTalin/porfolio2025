@@ -1,0 +1,54 @@
+---
+import { clientProjects, archiveProjects } from "../data/projects";
+---
+
+<section id="proyectos">
+    <div class="sec-head reveal">
+      <div><p class="mono kicker">01 — Trabajo seleccionado</p><h2>Proyectos</h2></div>
+      <p>Cinco webs de cliente en producción, empezando por la más reciente, Yuxta: arquitectura, reformas, restauración, eventos y una ONG. Pulsa cualquier proyecto para ver el detalle.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrar proyectos">
+      <button data-filter="all" aria-pressed="true">Todos</button>
+      <button data-filter="desarrollo" aria-pressed="false">Desarrollo Web</button>
+      <button data-filter="diseno" aria-pressed="false">Diseño Web</button>
+    </div>
+    <div class="grid" id="grid">
+      {clientProjects.map((p, i) => (
+        <article class={`card reveal in${p.featured ? " yuxta featured" : ""}`} data-kind={p.kind}>
+          <button type="button" class="thumb" data-project={p.title} aria-label={`Ver detalle de ${p.title}`} style="border:none;padding:0;cursor:pointer;width:100%;background:#171412">
+            <img src={p.img} alt={p.alt} loading="lazy" decoding="async" />
+          </button>
+          <div class="body">
+            <div class="meta"><span>{p.label}</span><span>{String(i + 1).padStart(2, "0")}</span></div>
+            <h3>{p.title}</h3>
+            <p>{p.desc}</p>
+            <div class="chips">{p.stack.map((x) => <span class="chip">{x}</span>)}</div>
+            <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:18px">
+              <a class="open" style="margin:0;min-height:36px;display:inline-flex;align-items:center" href={p.url} target="_blank" rel="noopener">Ver sitio ↗</a>
+              <button type="button" class="detailBtn" data-project={p.title} style="border:none;background:none;color:var(--muted);font:inherit;font-weight:700;cursor:pointer;min-height:36px;padding:0">Ver detalle</button>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <div class="archive reveal in"><h3>Archivo y aprendizaje</h3><p class="muted">Proyectos de práctica que muestran el camino, sin competir con el trabajo de cliente:</p><div id="archiveList">
+        {archiveProjects.map((p) => (
+          <div class="arch-row">
+            <span><strong>{p.title}</strong> <span class="muted">· {p.stack.join(", ")}</span></span>
+            <a href={p.url} target="_blank" rel="noopener">Ver en GitHub ↗</a>
+          </div>
+        ))}
+      </div></div>
+  </section>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <button class="mclose" id="mClose" aria-label="Cerrar">✕</button>
+  <div class="mthumb" id="mThumb"><img id="mImg" alt=""></div>
+  <div class="mbody">
+    <p class="mono muted" id="mMeta"></p>
+    <h3 id="mTitle"></h3>
+    <p id="mDesc"></p>
+    <div class="chips" id="mChips" style="margin:16px 0 22px"></div>
+    <a class="btn primary" id="mLink" href="#" target="_blank" rel="noopener">Ver proyecto ↗</a>
+  </div>
+</dialog>

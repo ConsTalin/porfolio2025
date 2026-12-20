@@ -1,48 +1,49 @@
-# Astro Starter Kit: Basics
+# Portfolio de Constanza Talin
 
-```sh
-npm create astro@latest -- --template basics
-```
+Portfolio personal de Constanza Talin, desarrolladora y diseñadora web, orientado a
+captar proyectos freelance. Construido con [Astro](https://astro.build) y desplegado
+en Netlify en [constanzatalin.com](https://constanzatalin.com).
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/astro/tree/latest/examples/basics)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/astro/tree/latest/examples/basics)
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/withastro/astro?devcontainer_path=.devcontainer/basics/devcontainer.json)
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-![just-the-basics](https://github.com/withastro/astro/assets/2244813/a0a5533c-a856-4198-8470-2d67b1d7c554)
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
+## Estructura
 
 ```text
 /
 ├── public/
-│   └── favicon.svg
+│   ├── favicon.ico
+│   ├── img/            # Retrato
+│   └── projects/       # Capturas de proyectos
 ├── src/
+│   ├── components/     # Header, Hero, Projects, Services, Experience, About, Contact, Footer
+│   ├── data/
+│   │   └── projects.ts # Proyectos (orden, textos, enlaces e imágenes)
 │   ├── layouts/
 │   │   └── Layout.astro
-│   └── pages/
-│       └── index.astro
-└── package.json
+│   ├── pages/
+│   │   ├── index.astro
+│   │   └── polpriv.astro
+│   ├── scripts/
+│   │   └── portfolio.ts # Filtros, modal, tema, formulario
+│   └── styles/
+│       └── portfolio.css
+└── netlify/functions/
+    └── contact.ts      # Envío del formulario de contacto (nodemailer)
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Para añadir o reordenar proyectos, edita `src/data/projects.ts` y deja la captura
+en `public/projects/`.
 
-## 🧞 Commands
+## Comandos
 
-All commands are run from the root of the project, from a terminal:
+| Comando           | Acción                                      |
+| :---------------- | :------------------------------------------ |
+| `npm install`     | Instala las dependencias                    |
+| `npm run dev`     | Servidor local en `localhost:4321`          |
+| `npm run build`   | Compila el sitio en `./dist/`              |
+| `npm run preview` | Previsualiza la compilación en local        |
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Formulario de contacto
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+El formulario envía a `/.netlify/functions/contact`, que usa nodemailer con las
+variables de entorno `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_USER`, `EMAIL_PASS` y
+`EMAIL` configuradas en Netlify. En local, la función solo responde si ejecutas
+el proyecto con Netlify Dev (`npx netlify dev`).

@@ -1,32 +1,56 @@
 ---
-import PolPriv from "../components/icons/PolPriv.astro";
-import SectionContainer from "../components/SectionContainer.astro";
 import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout title="Política de Privacidad" description="Política de privacidad de Constanza Talín, desarrolladora web y diseñadora UX/UI. Aquí encontrarás cómo manejo tus datos personales.">
-    <SectionContainer class="mt-25">
-    <h1 class="text-3xl font-semibold mb-3 flex items-center">
-        <PolPriv class="size-6 me-2" />
-        Política de Privacidad
-    </h1>
-    <h2 class=" text-xl md:text-2xl font-semibold text-red-300 dark:text-red-900">Datos que recopilo:</h2>
-    <p class="mb-4 text-base font-normal text-white/80 dark:text-gray-400 text-pretty">Recopilo la información que me proporcionas voluntariamente en el formulario de contacto:</p>
-    <ul class=" mb-4 text-base font-normal text-white/80 dark:text-gray-400 text-pretty">
-        <li>Nombre</li>
-        <li>Teléfono</li>
-        <li>Correo electrónico</li>
-        <li>Asunto</li>
-        <li>Mensaje</li>
-    </ul>
-    <h2 class=" text-xl md:text-2xl font-semibold text-red-300 dark:text-red-900">¿Para qué uso tus datos?</h2>
-    <p class="mb-4 text-base font-normal text-white/80 dark:text-gray-400 text-pretty">Para poder responder a tus consultas y ponerme en contacto contigo de manera adecuada.</p>
-    <h2 class=" text-xl md:text-2xl font-semibold text-red-300 dark:text-red-900">Conservación de datos:</h2>
-    <p class="mb-4 text-base font-normal text-white/80 dark:text-gray-400 text-pretty">Tus datos se conservarán únicamente mientras sea necesario para responder a tu consulta o solicitud.</p>
-    <h2 class=" text-xl md:text-2xl font-semibold text-red-300 dark:text-red-900">No comparto tus datos:</h2>
-    <p class="mb-4 text-base font-normal text-white/80 dark:text-gray-400 text-pretty">No vendo, cedo ni comparto tus datos personales con terceros.</p>
-    <h2 class=" text-xl md:text-2xl font-semibold text-red-300 dark:text-red-900">Derechos:</h2>
-    <p class="mb-4 text-base font-normal text-white/80 dark:text-gray-400 text-pretty">Tienes derecho a acceder, rectificar o eliminar tus datos en cualquier momento. Para ello, puedes enviar un correo a: 
-        <a class = "text-red-400 hover:underline dark:text-back/80" href="mailto:constanzatalin@gmail.com">constanzatalin@gmail.com.</a> </p>
-    </SectionContainer>
+<Layout
+  title="Política de privacidad — Constanza Talin"
+  description="Política de privacidad de constanzatalin.com: qué datos recoge el formulario de contacto, para qué se usan y cómo ejercer tus derechos."
+>
+  <main class="wrap">
+    <section>
+      <p class="mono kicker">Legal</p>
+      <h1 style="font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:12px 0 28px">
+        Política de privacidad
+      </h1>
+
+      <h2>Datos que recopilo</h2>
+      <p>
+        La información que me proporcionas voluntariamente en el formulario de
+        contacto: nombre, correo electrónico, asunto y mensaje.
+      </p>
+
+      <h2>¿Para qué uso tus datos?</h2>
+      <p>
+        Para responder a tu consulta y, en su caso, preparar una propuesta de
+        servicios de diseño y desarrollo web. La base legal es tu consentimiento
+        al enviar el formulario.
+      </p>
+
+      <h2>Conservación de datos</h2>
+      <p>
+        Tus datos se conservarán únicamente mientras sea necesario para responder
+        a tu consulta o solicitud y durante los plazos exigidos por la normativa
+        aplicable.
+      </p>
+
+      <h2>No comparto tus datos</h2>
+      <p>
+        No vendo, cedo ni comparto tus datos personales con terceros con fines
+        comerciales. El envío del formulario se procesa a través de la
+        infraestructura de alojamiento del sitio, que actúa como encargada del
+        tratamiento.
+      </p>
+
+      <h2>Derechos</h2>
+      <p>
+        Tienes derecho a acceder, rectificar o eliminar tus datos en cualquier
+        momento. Para ello, puedes enviar un correo a
+        <a href="mailto:constanzatalin@gmail.com">constanzatalin@gmail.com</a>.
+        También puedes reclamar ante la Agencia Española de Protección de Datos
+        si consideras que el tratamiento no se ajusta a la normativa.
+      </p>
+
+      <p><a href="/">← Volver al portfolio</a></p>
+    </section>
+  </main>
 </Layout>
